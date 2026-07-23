@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "apple.kaaiyuki.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"DarknessLightmapMixin",
+		"DarknessFogMixin",
+		"DarknessExtractMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

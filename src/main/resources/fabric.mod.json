@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "removedeepdark",
+	"version": "${version}",
+	"name": "RemoveDeepDark",
+	"description": "Removes all visual effects of the Darkness mob effect (Deep Dark / Warden). Disables screen darkening, fog, and pulsation client-side.",
+	"authors": [
+		"kaaiyuki"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/removedeepdark/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "apple.kaaiyuki.RemoveDeepDark",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "apple.kaaiyuki.client.RemoveDeepDarkClient",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"removedeepdark.mixins.json",
+		{
+			"config": "removedeepdark.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}
