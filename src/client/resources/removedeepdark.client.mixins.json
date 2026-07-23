@@ -1,13 +1,16 @@
 {
 	"required": true,
 	"package": "apple.kaaiyuki.client.mixin",
-	"compatibilityLevel": "JAVA_25",
+	"compatibilityLevel": "JAVA_17",
 	"client": [
 		"DarknessLightmapMixin",
 		"DarknessFogMixin",
-		"DarknessExtractMixin"
+		"DarknessExtractMixin",
+		"LegacyDarknessLightmapMixin",
+		"WardenNotificationMixin",
+		"ClientCommandMixin"
 	],
 	"injectors": {
-		"defaultRequire": 1
+		"defaultRequire": 0
 	}
 }

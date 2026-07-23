@@ -1,3 +1,12 @@
+/*
+ * ==============================================================================
+ * RemoveDeepDark
+ * Note: This code is un-obfuscated (open source). You can view, contribute,
+ * or fetch the full source code on GitHub:
+ * https://github.com/akikohatsune/removedeepdark
+ * ==============================================================================
+ */
+
 package apple.kaaiyuki.client.mixin;
 
 import net.minecraft.client.renderer.LightmapRenderStateExtractor;
@@ -8,13 +17,12 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
- * Neutralizes the Darkness mob effect's impact on the lightmap.
- * Forces calculateDarknessScale to return 0, removing the pulsating
- * screen dimming effect entirely.
+ * Neutralizes the Darkness mob effect's impact on the lightmap in MC 26.1+.
+ * Uses require = 0 for backwards compatibility with older MC versions.
  */
 @Mixin(LightmapRenderStateExtractor.class)
 public class DarknessLightmapMixin {
-	@Inject(method = "calculateDarknessScale", at = @At("HEAD"), cancellable = true)
+	@Inject(method = "calculateDarknessScale", at = @At("HEAD"), cancellable = true, require = 0)
 	private void removeDarknessScale(LivingEntity entity, float darknessEffect, float partialTick, CallbackInfoReturnable<Float> cir) {
 		cir.setReturnValue(0.0f);
 	}

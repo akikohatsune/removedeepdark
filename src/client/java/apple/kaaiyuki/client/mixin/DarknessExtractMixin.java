@@ -1,3 +1,12 @@
+/*
+ * ==============================================================================
+ * RemoveDeepDark
+ * Note: This code is un-obfuscated (open source). You can view, contribute,
+ * or fetch the full source code on GitHub:
+ * https://github.com/akikohatsune/removedeepdark
+ * ==============================================================================
+ */
+
 package apple.kaaiyuki.client.mixin;
 
 import net.minecraft.client.renderer.LightmapRenderStateExtractor;
@@ -8,13 +17,12 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Ensures the Darkness effect does not reduce screen brightness
- * by zeroing out the darknessEffectScale in the LightmapRenderState
- * after the extract method populates it.
+ * Neutralizes darkness in LightmapRenderState in MC 26.1+.
+ * Uses require = 0 for backwards compatibility with older MC versions.
  */
 @Mixin(LightmapRenderStateExtractor.class)
 public class DarknessExtractMixin {
-	@Inject(method = "extract", at = @At("TAIL"))
+	@Inject(method = "extract", at = @At("TAIL"), require = 0)
 	private void neutralizeDarknessInRenderState(LightmapRenderState state, float partialTick, CallbackInfo ci) {
 		state.darknessEffectScale = 0.0f;
 	}
