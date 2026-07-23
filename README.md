@@ -8,10 +8,12 @@ RemoveDeepDark is a client-side Fabric mod for Minecraft versions 1.19+ up to 26
 
 | Command | Description |
 | --- | --- |
+| `/rdn main off` | Disable RemoveDeepDark feature (restore vanilla darkness & fog) |
+| `/rdn main on` | Enable RemoveDeepDark feature (remove darkness & fog) |
 | `/rdn mess off` | Disable chat notifications when Warden emerges |
 | `/rdn mess on` | Enable chat notifications |
 | `/rdn ver` | Check mod version and environment details |
-| `/rdn` | View notification status and command help |
+| `/rdn` | View feature status and command help |
 
 ---
 

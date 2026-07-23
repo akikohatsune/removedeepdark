@@ -5,6 +5,7 @@
 	"client": [
 		"DarknessLightmapMixin",
 		"DarknessFogMixin",
+		"MobEffectFogMixin",
 		"DarknessExtractMixin",
 		"LegacyDarknessLightmapMixin",
 		"WardenNotificationMixin",

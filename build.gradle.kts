@@ -6,12 +6,9 @@ version = providers.gradleProperty("mod_version").get()
 group = providers.gradleProperty("maven_group").get()
 
 loom {
-	splitEnvironmentSourceSets()
-
 	mods {
 		register("removedeepdark") {
 			sourceSet(sourceSets.main.get())
-			sourceSet(sourceSets.getByName("client"))
 		}
 	}
 }
@@ -49,7 +46,6 @@ tasks.jar {
 
 	// Include raw .java source code directly inside the output JAR for full open-source visibility
 	from(sourceSets.main.get().allSource)
-	from(sourceSets.getByName("client").allSource)
 
 	from("LICENSE") {
 		rename { "${it}_$projectName" }
