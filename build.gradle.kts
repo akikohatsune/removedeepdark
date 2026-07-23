@@ -45,6 +45,8 @@ tasks.jar {
 	val projectName = project.name
 	inputs.property("projectName", projectName)
 
+	duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
 	// Include raw .java source code directly inside the output JAR for full open-source visibility
 	from(sourceSets.main.get().allSource)
 	from(sourceSets.getByName("client").allSource)
@@ -54,7 +56,7 @@ tasks.jar {
 	}
 }
 
-// Disable remapping to intermediary so the JAR remains named (un-obfuscated Mojang mappings)
-tasks.remapJar {
+// Disable any remapping tasks dynamically so the JAR remains un-obfuscated (named Mojang mappings)
+tasks.matching { it.name.startsWith("remap") }.configureEach {
 	enabled = false
 }
