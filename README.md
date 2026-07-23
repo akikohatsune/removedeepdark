@@ -47,4 +47,4 @@ Requires JDK 25+ for MC 26.1 development environment.
 
 This project is completely open source. Feel free to inspect, contribute, or use code snippets in your own projects.
 
-- **License**: CC0-1.0 (Public Domain)
+- **License**: MIT

@@ -11,7 +11,7 @@
 		"homepage": "https://ayanomi.io.vn/",
 		"sources": "https://github.com/akikohatsune/removedeepdark"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/removedeepdark/icon.png",
 	"environment": "client",
 	"mixins": [
