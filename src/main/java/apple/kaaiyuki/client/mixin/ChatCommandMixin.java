@@ -38,7 +38,7 @@ public class ChatCommandMixin {
 		String cmd = trimmed.substring(1).trim().toLowerCase();
 
 		if (cmd.equalsIgnoreCase("rdn ver") || cmd.equalsIgnoreCase("rdn version")) {
-			sendChat("RemoveDeepDark v1.0.0 (MC 26.1+ - Fabric Client)");
+			sendChat("RemoveDeepDark v1.2 (MC 26.2+ - Fabric Client)");
 		} else if (cmd.equalsIgnoreCase("rdn main off")) {
 			WardenNotificationState.setModEnabled(false);
 			sendChat("RemoveDeepDark feature turned OFF.");
@@ -54,7 +54,7 @@ public class ChatCommandMixin {
 		} else {
 			boolean mainState = WardenNotificationState.isModEnabled();
 			boolean msgState = WardenNotificationState.isMessageEnabled();
-			sendChat("RemoveDeepDark v1.0.0 | Notifications: " + (mainState ? "ON" : "OFF") + " | Messages: " + (msgState ? "ON" : "OFF") + " | Commands:");
+			sendChat("RemoveDeepDark v1.2 | Notifications: " + (mainState ? "ON" : "OFF") + " | Messages: " + (msgState ? "ON" : "OFF") + " | Commands:");
 			sendChat("  /rdn mess <on|off>, /rdn ver");
 		}
 
