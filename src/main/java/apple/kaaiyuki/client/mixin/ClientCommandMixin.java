@@ -68,7 +68,7 @@ public class ClientCommandMixin {
 
 		if (cmd.startsWith("rdn")) {
 			if (cmd.equalsIgnoreCase("rdn ver") || cmd.equalsIgnoreCase("rdn version")) {
-				sendChat("RemoveDeepDark v1.0.0 (MC 26.1 - Fabric Client)");
+				sendChat("RemoveDeepDark v1.2 (MC 26.1 - Fabric Client)");
 				ci.cancel();
 			} else if (cmd.equalsIgnoreCase("rdn main off")) {
 				WardenNotificationState.setModEnabled(false);
@@ -89,7 +89,7 @@ public class ClientCommandMixin {
 			} else if (cmd.startsWith("rdn")) {
 				boolean mainState = WardenNotificationState.isModEnabled();
 				boolean msgState = WardenNotificationState.isMessageEnabled();
-				sendChat("RemoveDeepDark v1.0.0 | Main: " + (mainState ? "ON" : "OFF") + " | Messages: " + (msgState ? "ON" : "OFF") + " | Commands: /rdn main <on|off>, /rdn mess <on|off>, /rdn ver");
+				sendChat("RemoveDeepDark v1.2 | Main: " + (mainState ? "ON" : "OFF") + " | Messages: " + (msgState ? "ON" : "OFF") + " | Commands: /rdn main <on|off>, /rdn mess <on|off>, /rdn ver");
 				ci.cancel();
 			}
 		}
