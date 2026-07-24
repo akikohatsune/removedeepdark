@@ -19,11 +19,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
  * Neutralizes darkness in LightmapRenderState in MC 26.1+.
- * Uses require = 0 for backwards compatibility with older MC versions.
  */
 @Mixin(LightmapRenderStateExtractor.class)
 public class DarknessExtractMixin {
-	@Inject(method = "extract", at = @At("TAIL"), require = 0)
+	@Inject(method = "extract", at = @At("TAIL"))
 	private void neutralizeDarknessInRenderState(LightmapRenderState state, float partialTick, CallbackInfo ci) {
 		if (WardenNotificationState.isModEnabled()) {
 			state.darknessEffectScale = 0.0f;

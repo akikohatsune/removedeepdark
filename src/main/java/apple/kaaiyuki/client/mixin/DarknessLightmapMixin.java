@@ -19,11 +19,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
  * Neutralizes the Darkness mob effect's impact on the lightmap in MC 26.1+.
- * Uses require = 0 for backwards compatibility with older MC versions.
  */
 @Mixin(LightmapRenderStateExtractor.class)
 public class DarknessLightmapMixin {
-	@Inject(method = "calculateDarknessScale", at = @At("HEAD"), cancellable = true, require = 0)
+	@Inject(method = "calculateDarknessScale", at = @At("HEAD"), cancellable = true)
 	private void removeDarknessScale(LivingEntity entity, float darknessEffect, float partialTick, CallbackInfoReturnable<Float> cir) {
 		if (WardenNotificationState.isModEnabled()) {
 			cir.setReturnValue(0.0f);

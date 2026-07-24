@@ -7,9 +7,9 @@
 		"DarknessFogMixin",
 		"MobEffectFogMixin",
 		"DarknessExtractMixin",
-		"LegacyDarknessLightmapMixin",
 		"WardenNotificationMixin",
-		"ClientCommandMixin"
+		"ChatCommandMixin",
+		"RdnCommandRegistrationMixin"
 	],
 	"injectors": {
 		"defaultRequire": 0

@@ -17,9 +17,10 @@ RemoveDeepDark is a client-side Fabric mod for Minecraft versions 1.19+ up to 26
 
 ---
 
-## Compatibility
+## Compatibility & Dependencies
 
-- **Minecraft**: Compatible with all versions >= 1.19 (1.19.x, 1.20.x, 1.21.x, up to 26.1+).
+- **Zero Fabric API Dependency**: Runs completely **standalone** on Fabric Loader alone. Does **NOT** require Fabric API (`fabric-api`).
+- **Minecraft**: Compatible with **Minecraft 26.1+** (Mojang Mappings).
 - **Environment**: Client-side only. Safe to use on vanilla and modded multiplayer servers.
 - **Mod Loader**: Fabric Loader >= 0.14.0.
 

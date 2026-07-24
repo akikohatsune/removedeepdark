@@ -22,9 +22,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 /**
  * Ensures MobEffectFogEnvironment reports DarknessFogEnvironment as not applicable.
  */
-@Mixin(value = MobEffectFogEnvironment.class, remap = true)
+@Mixin(MobEffectFogEnvironment.class)
 public class MobEffectFogMixin {
-	@Inject(method = "isApplicable", at = @At("HEAD"), cancellable = true, require = 0)
+	@Inject(method = "isApplicable", at = @At("HEAD"), cancellable = true)
 	private void disableDarknessFogApplicable(FogType fogType, Entity entity, CallbackInfoReturnable<Boolean> cir) {
 		if (WardenNotificationState.isModEnabled() && (Object) this instanceof DarknessFogEnvironment) {
 			cir.setReturnValue(false);

@@ -45,8 +45,8 @@ public class WardenNotificationMixin {
 			if (now - lastNotificationTime > COOLDOWN_MS) {
 				lastNotificationTime = now;
 				Minecraft client = Minecraft.getInstance();
-				if (client.player != null && client.gui != null && client.gui.getChat() != null) {
-					client.gui.getChat().addClientSystemMessage(
+				if (client.player != null) {
+					client.player.sendSystemMessage(
 						RdnTextUtil.createMessage("Something emerges from the Deep Dark...")
 					);
 				}
