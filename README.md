@@ -1,6 +1,6 @@
 # RemoveDeepDark
 
-RemoveDeepDark is a client-side Fabric mod for Minecraft versions 1.19+ up to 26.1+. It completely eliminates all screen dimming, darkness fog, and pulsation effects caused by the Darkness mob effect (Warden / Deep Dark).
+RemoveDeepDark is a client-side Fabric mod for Minecraft versions 1.19+ up to 26.1+. It completely eliminates all screen dimming, darkness fog caused by the Darkness mob effect (Warden / Deep Dark).
 
 ---
 
